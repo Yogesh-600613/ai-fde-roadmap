@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+fde-progress*.json
+progress.json

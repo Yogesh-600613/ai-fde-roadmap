@@ -1,0 +1,1208 @@
+[
+  {
+    "id": "01",
+    "title": "Python foundations",
+    "when": "Weeks 1–5",
+    "desc": "Start here. Complete CS50P lectures and problem sets; no AI-generated solutions.",
+    "branches": [
+      {
+        "title": "Set up your lab",
+        "links": [
+          {
+            "url": "https://missing.csail.mit.edu/",
+            "label": "MIT Missing Semester — shell & tools"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "01-01-01",
+            "text": "Install WSL2 Ubuntu, VS Code, Python and Git; create a personal learning repository",
+            "gate": false
+          },
+          {
+            "id": "01-01-02",
+            "text": "Create a virtual environment; install packages with pip; disable AI autocomplete in the practice workspace",
+            "gate": false
+          }
+        ]
+      },
+      {
+        "title": "Harvard CS50P — first half",
+        "links": [
+          {
+            "url": "https://cs50.harvard.edu/python/",
+            "label": "CS50P course + assignments"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=nLRL_NcnK-4",
+            "label": "Full university course video"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "01-02-01",
+            "text": "Week 0: functions, variables and problem set",
+            "gate": false
+          },
+          {
+            "id": "01-02-02",
+            "text": "Week 1: conditionals and problem set",
+            "gate": false
+          },
+          {
+            "id": "01-02-03",
+            "text": "Week 2: loops and problem set",
+            "gate": false
+          },
+          {
+            "id": "01-02-04",
+            "text": "Week 3: exceptions and problem set",
+            "gate": false
+          },
+          {
+            "id": "01-02-05",
+            "text": "Week 4: libraries and problem set",
+            "gate": false
+          }
+        ]
+      },
+      {
+        "title": "Harvard CS50P — second half",
+        "links": [
+          {
+            "url": "https://cs50.harvard.edu/python/",
+            "label": "CS50P course + assignments"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "01-03-01",
+            "text": "Week 5: unit tests and problem set",
+            "gate": false
+          },
+          {
+            "id": "01-03-02",
+            "text": "Week 6: file I/O and problem set",
+            "gate": false
+          },
+          {
+            "id": "01-03-03",
+            "text": "Week 7: regular expressions and problem set",
+            "gate": false
+          },
+          {
+            "id": "01-03-04",
+            "text": "Week 8: object-oriented programming and problem set",
+            "gate": false
+          },
+          {
+            "id": "01-03-05",
+            "text": "Week 9: additional Python features and final project",
+            "gate": false
+          }
+        ]
+      },
+      {
+        "title": "Independent practice and gate",
+        "links": [
+          {
+            "url": "https://missing.csail.mit.edu/",
+            "label": "MIT Missing Semester — debugging"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "01-04-01",
+            "text": "Use breakpoints, step into functions, inspect variables and read tracebacks",
+            "gate": false
+          },
+          {
+            "id": "01-04-02",
+            "text": "Build a log analyser or expense tracker independently; add pytest tests and edge cases",
+            "gate": false
+          },
+          {
+            "id": "01-04-03",
+            "text": "GATE: rebuild a CLI from an empty file without AI, explain every function and fix three deliberate bugs",
+            "gate": true
+          }
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "id": "A",
+    "title": "Claude Academy — public course badges",
+    "when": "Parallel · weeks 1–24",
+    "desc": "Free public courses. A completion badge is not a proctored certification. Some courses have no badge; verify the course page before claiming a credential. Complete courses once even if referenced in another phase.",
+    "branches": [
+      {
+        "title": "Start alongside CS50P — AI fundamentals",
+        "links": [
+          {
+            "label": "Public Claude Academy",
+            "url": "https://academy.claude.com/courses"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "A-01-01",
+            "text": "Claude 101 — complete course and save badge if offered",
+            "gate": false
+          },
+          {
+            "id": "A-01-02",
+            "text": "AI capabilities and limitations — complete course",
+            "gate": false
+          },
+          {
+            "id": "A-01-03",
+            "text": "AI Fluency: Framework and foundations — complete course",
+            "gate": false
+          },
+          {
+            "id": "A-01-04",
+            "text": "Claude Platform 101 — complete after API basics",
+            "gate": false
+          }
+        ]
+      },
+      {
+        "title": "After Python and backend — coding agents",
+        "links": [
+          {
+            "label": "Claude Academy course catalogue",
+            "url": "https://academy.claude.com/courses"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "A-02-01",
+            "text": "Claude Code 101 — complete course",
+            "gate": false
+          },
+          {
+            "id": "A-02-02",
+            "text": "Claude Code in Action — complete course",
+            "gate": false
+          },
+          {
+            "id": "A-02-03",
+            "text": "The AI-native SDLC playbook — study and apply to a repo",
+            "gate": false
+          },
+          {
+            "id": "A-02-04",
+            "text": "Introduction to agent skills — create and test a skill",
+            "gate": false
+          },
+          {
+            "id": "A-02-05",
+            "text": "Introduction to subagents — build and test a subagent",
+            "gate": false
+          }
+        ]
+      },
+      {
+        "title": "Weeks 15–20 — Claude application development",
+        "links": [
+          {
+            "label": "Building with the Claude API",
+            "url": "https://academy.claude.com/courses/building-with-the-claude-api"
+          },
+          {
+            "label": "Claude Academy catalogue",
+            "url": "https://academy.claude.com/courses"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "A-03-01",
+            "text": "Building with the Claude API — complete hands-on labs",
+            "gate": false
+          },
+          {
+            "id": "A-03-02",
+            "text": "Tool use with the Messages API — complete labs",
+            "gate": false
+          },
+          {
+            "id": "A-03-03",
+            "text": "Give Claude the right context — complete course and test context strategies",
+            "gate": false
+          },
+          {
+            "id": "A-03-04",
+            "text": "Introduction to MCP — complete course",
+            "gate": false
+          },
+          {
+            "id": "A-03-05",
+            "text": "Build an MCP server — complete labs",
+            "gate": false
+          },
+          {
+            "id": "A-03-06",
+            "text": "MCP: Advanced topics — complete labs",
+            "gate": false
+          }
+        ]
+      },
+      {
+        "title": "Weeks 21–24 — reliable enterprise AI",
+        "links": [
+          {
+            "label": "Claude Academy catalogue",
+            "url": "https://academy.claude.com/courses"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "A-04-01",
+            "text": "Introduction to evals — create a repeatable evaluation",
+            "gate": false
+          },
+          {
+            "id": "A-04-02",
+            "text": "Deploying Claude Enterprise with confidence — complete course",
+            "gate": false
+          },
+          {
+            "id": "A-04-03",
+            "text": "Building effective human-agent teams — complete course",
+            "gate": false
+          },
+          {
+            "id": "A-04-04",
+            "text": "Save and verify relevant earned badge links; add only genuine credentials to LinkedIn",
+            "gate": false
+          }
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "id": "02",
+    "title": "Engineering essentials",
+    "when": "Weeks 6–8",
+    "desc": "Learn how applications work outside the editor. Start DSA in parallel.",
+    "branches": [
+      {
+        "title": "Linux, Git and shell",
+        "links": [
+          {
+            "url": "https://missing.csail.mit.edu/",
+            "label": "MIT Missing Semester — full course"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "02-01-01",
+            "text": "Navigate paths; use grep, find, pipes, redirects and permissions",
+            "gate": false
+          },
+          {
+            "id": "02-01-02",
+            "text": "Inspect processes, environment variables, logs and exit codes; write a Bash script",
+            "gate": false
+          },
+          {
+            "id": "02-01-03",
+            "text": "Use Git commits, branches, merge conflicts, pull requests and .gitignore; recover a mistaken change",
+            "gate": false
+          }
+        ]
+      },
+      {
+        "title": "Networking and web fundamentals",
+        "links": [
+          {
+            "url": "https://www.practicalnetworking.net/classes/network-fundamentals/",
+            "label": "Practical Networking — fundamentals"
+          },
+          {
+            "url": "https://www.freecodecamp.org/news/learn-hardware-cloud-devops-networking-security-databases-dns-git-and-linux",
+            "label": "freeCodeCamp IT Fundamentals bootcamp (13h; selected chapters)"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "02-02-01",
+            "text": "Explain IP, DNS, TCP, ports, TLS, HTTP and request/response",
+            "gate": false
+          },
+          {
+            "id": "02-02-02",
+            "text": "Use curl, nslookup/dig, ping and ss to investigate failures; interpret status codes and JSON",
+            "gate": false
+          },
+          {
+            "id": "02-02-03",
+            "text": "Explain REST, headers, authentication and rate limits; call a public API in Python",
+            "gate": false
+          }
+        ]
+      },
+      {
+        "title": "SQL and PostgreSQL",
+        "links": [
+          {
+            "url": "https://www.freecodecamp.org/news/postgresql-full-course",
+            "label": "Amigoscode PostgreSQL full course (4h)"
+          },
+          {
+            "url": "https://sqlbolt.com/",
+            "label": "SQLBolt exercises"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "02-03-01",
+            "text": "Install PostgreSQL; create tables, keys and CRUD queries",
+            "gate": false
+          },
+          {
+            "id": "02-03-02",
+            "text": "Practice joins, GROUP BY, subqueries, indexes and transactions",
+            "gate": false
+          },
+          {
+            "id": "02-03-03",
+            "text": "Connect Python to PostgreSQL; use parameterized queries and explain SQL injection prevention",
+            "gate": false
+          },
+          {
+            "id": "02-03-04",
+            "text": "GATE: design document metadata tables, write 10 queries and diagnose a broken HTTP request independently",
+            "gate": true
+          }
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "id": "03",
+    "title": "Backend and deployment",
+    "when": "Weeks 9–12",
+    "desc": "Build a real service before adding LLMs.",
+    "branches": [
+      {
+        "title": "FastAPI and application engineering",
+        "links": [
+          {
+            "url": "https://www.youtube.com/watch?v=0sOvCWFmrtA",
+            "label": "freeCodeCamp Python API Development (19h; use relevant chapters)"
+          },
+          {
+            "url": "https://fastapi.tiangolo.com/tutorial/",
+            "label": "FastAPI current tutorial"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "03-01-01",
+            "text": "Implement GET/POST/PATCH/DELETE endpoints, validation and status codes",
+            "gate": false
+          },
+          {
+            "id": "03-01-02",
+            "text": "Use PostgreSQL, SQLAlchemy and Alembic migrations; separate API, services and data layer",
+            "gate": false
+          },
+          {
+            "id": "03-01-03",
+            "text": "Implement authentication and authorization; manage secrets with environment variables",
+            "gate": false
+          },
+          {
+            "id": "03-01-04",
+            "text": "Write unit and integration tests using pytest; add structured logs and error handling",
+            "gate": false
+          }
+        ]
+      },
+      {
+        "title": "Docker and CI/CD",
+        "links": [
+          {
+            "url": "https://www.freecodecamp.org/news/docker-full-course",
+            "label": "freeCodeCamp Docker Full Course (7h)"
+          },
+          {
+            "url": "https://docs.docker.com/compose/gettingstarted/",
+            "label": "Docker Compose quickstart"
+          },
+          {
+            "url": "https://docs.gitlab.com/ci/",
+            "label": "GitLab CI/CD docs"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "03-02-01",
+            "text": "Build a Docker image; use ports, volumes, networking and non-root runtime",
+            "gate": false
+          },
+          {
+            "id": "03-02-02",
+            "text": "Run FastAPI + PostgreSQL using Compose; diagnose a broken container",
+            "gate": false
+          },
+          {
+            "id": "03-02-03",
+            "text": "Build GitLab CI pipeline for lint, tests and image build; understand each YAML step",
+            "gate": false
+          }
+        ]
+      },
+      {
+        "title": "Minimal frontend and project gate",
+        "links": [
+          {
+            "url": "https://fastapi.tiangolo.com/tutorial/",
+            "label": "FastAPI interactive OpenAPI documentation"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "03-03-01",
+            "text": "Learn enough HTML, CSS, JavaScript fetch and forms to demonstrate an API; use Swagger UI first",
+            "gate": false
+          },
+          {
+            "id": "03-03-02",
+            "text": "DocFlow V1–V3: CLI classification, metadata database, upload API; add a minimal UI",
+            "gate": false
+          },
+          {
+            "id": "03-03-03",
+            "text": "GATE: independently create and test a database-backed API, containerize it and explain the deployment",
+            "gate": true
+          }
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "id": "04",
+    "title": "AI-assisted software delivery",
+    "when": "Weeks 13–14",
+    "desc": "Use AI as a force multiplier, not a substitute for understanding.",
+    "branches": [
+      {
+        "title": "Purchased: Ed Donner AI Coder",
+        "links": [
+          {
+            "url": "https://edwarddonner.com/curriculum/",
+            "label": "Ed Donner curriculum — open AI Coder in your purchased library"
+          },
+          {
+            "url": "https://academy.claude.com/courses",
+            "label": "Claude Academy course catalog"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "04-01-01",
+            "text": "Complete AI Coder introductory coding-agent modules; compare Claude Code, Copilot and Codex workflows",
+            "gate": false
+          },
+          {
+            "id": "04-01-02",
+            "text": "Complete Claude Code 101 (or current introductory equivalent) and Claude Code in action",
+            "gate": false
+          },
+          {
+            "id": "04-01-03",
+            "text": "Practice repository instructions, plans, context, checkpoints, skills, subagents and MCP integrations",
+            "gate": false
+          },
+          {
+            "id": "04-01-04",
+            "text": "Run agent-driven changes with explicit tests, diff review, approvals and rollback; never grant unnecessary permissions",
+            "gate": false
+          },
+          {
+            "id": "04-01-05",
+            "text": "GATE: explain, review and independently repair an AI-generated change; show evidence from tests",
+            "gate": true
+          }
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "id": "05",
+    "title": "Applied AI and agent engineering",
+    "when": "Weeks 15–20",
+    "desc": "Complete the relevant purchased AI FDE course modules alongside official Claude training.",
+    "branches": [
+      {
+        "title": "LLM foundations and Claude API",
+        "links": [
+          {
+            "url": "https://academy.claude.com/courses",
+            "label": "Claude Academy — AI fluency / Claude Platform 101"
+          },
+          {
+            "url": "https://academy.claude.com/courses/building-with-the-claude-api",
+            "label": "Building with the Claude API (9h)"
+          },
+          {
+            "url": "https://www.aicodex.to/articles/claude-fde-learning-path",
+            "label": "AI Codex FDE learning path"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "05-01-01",
+            "text": "Study AI capabilities, limitations, model selection, tokens, context windows and pricing",
+            "gate": false
+          },
+          {
+            "id": "05-01-02",
+            "text": "Complete Claude Platform 101; make API calls using Python with safe secret storage",
+            "gate": false
+          },
+          {
+            "id": "05-01-03",
+            "text": "Implement system prompts, few-shot examples, structured outputs, schema validation and streaming",
+            "gate": false
+          },
+          {
+            "id": "05-01-04",
+            "text": "Handle errors, timeouts, rate limits, retries and token budgets; compare quality and latency",
+            "gate": false
+          }
+        ]
+      },
+      {
+        "title": "Tools, MCP and agent skills",
+        "links": [
+          {
+            "url": "https://academy.claude.com/courses",
+            "label": "Claude Academy — Tool use, MCP and skills"
+          },
+          {
+            "url": "https://edwarddonner.com/curriculum/",
+            "label": "Purchased AI FDE / AI Coder"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "05-02-01",
+            "text": "Complete Tool use with the Messages API; implement a tool with a strict schema",
+            "gate": false
+          },
+          {
+            "id": "05-02-02",
+            "text": "Complete Introduction to MCP, Build an MCP server and advanced MCP topics as needed",
+            "gate": false
+          },
+          {
+            "id": "05-02-03",
+            "text": "Build a local read-only MCP server for synthetic document metadata; test permissions and errors",
+            "gate": false
+          },
+          {
+            "id": "05-02-04",
+            "text": "Complete Introduction to agent skills and Introduction to subagents; build one reusable skill",
+            "gate": false
+          },
+          {
+            "id": "05-02-05",
+            "text": "Implement a bounded tool-calling loop with explicit stop conditions and human approval",
+            "gate": false
+          }
+        ]
+      },
+      {
+        "title": "Purchased: Ed Donner AI FDE",
+        "links": [
+          {
+            "url": "https://edwarddonner.com/curriculum/",
+            "label": "Ed Donner curriculum — open AI FDE in your purchased library"
+          },
+          {
+            "url": "https://academy.claude.com/courses",
+            "label": "Claude Academy — Give Claude the right context"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "05-03-01",
+            "text": "Complete modules on agent harnesses, context engineering and memory; implement state and context trimming",
+            "gate": false
+          },
+          {
+            "id": "05-03-02",
+            "text": "Complete orchestration and evaluation modules; compare workflow vs autonomous agent",
+            "gate": false
+          },
+          {
+            "id": "05-03-03",
+            "text": "Learn RAG basics: chunking, embeddings, retrieval, citations and failure cases; implement one small retrieval feature",
+            "gate": false
+          },
+          {
+            "id": "05-03-04",
+            "text": "Build an agent with one or two tools first; add multi-agent orchestration only when justified",
+            "gate": false
+          },
+          {
+            "id": "05-03-05",
+            "text": "DocFlow V4: classify documents, extract fields, validate against submitted data; use synthetic examples",
+            "gate": false
+          },
+          {
+            "id": "05-03-06",
+            "text": "GATE: explain the agent loop, tool contracts, failure cases and independently debug a faulty tool call",
+            "gate": true
+          }
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "id": "06",
+    "title": "Production AI engineering",
+    "when": "Weeks 21–24",
+    "desc": "Prove reliability, security and deployability, not just a demo.",
+    "branches": [
+      {
+        "title": "Evaluation and reliability",
+        "links": [
+          {
+            "url": "https://academy.claude.com/courses",
+            "label": "Claude Academy — Introduction to evals"
+          },
+          {
+            "url": "https://academy.claude.com/courses/building-with-the-claude-api",
+            "label": "Claude API evaluation modules"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "06-01-01",
+            "text": "Create a labeled synthetic document dataset; define accuracy, field-match and abstention metrics",
+            "gate": false
+          },
+          {
+            "id": "06-01-02",
+            "text": "Build repeatable evals and compare prompt/model changes against a baseline",
+            "gate": false
+          },
+          {
+            "id": "06-01-03",
+            "text": "Measure cost, latency, failed tool calls, retry behavior and regression cases",
+            "gate": false
+          },
+          {
+            "id": "06-01-04",
+            "text": "Implement confidence rules based on measurable evidence, human review, idempotency and bounded retries",
+            "gate": false
+          }
+        ]
+      },
+      {
+        "title": "Security and enterprise deployment",
+        "links": [
+          {
+            "url": "https://academy.claude.com/courses",
+            "label": "Claude Academy — Enterprise deployment and AI-native SDLC"
+          },
+          {
+            "url": "https://learn.microsoft.com/en-us/azure/container-apps/get-started",
+            "label": "Microsoft Learn — Azure Container Apps"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "06-02-01",
+            "text": "Threat-model prompt injection, untrusted files, PII, authorization and data leakage",
+            "gate": false
+          },
+          {
+            "id": "06-02-02",
+            "text": "Implement allowlisted tools, least privilege, input limits, output validation and audit logging",
+            "gate": false
+          },
+          {
+            "id": "06-02-03",
+            "text": "Deploy a containerized demo to Azure; configure secrets, health checks, logging and budget alerts; delete unused resources",
+            "gate": false
+          },
+          {
+            "id": "06-02-04",
+            "text": "Add CI tests and eval regression checks; document rollback and incident triage",
+            "gate": false
+          },
+          {
+            "id": "06-02-05",
+            "text": "DocFlow V5: queue or background worker, monitoring, secure deployment and human approval",
+            "gate": false
+          },
+          {
+            "id": "06-02-06",
+            "text": "GATE: demonstrate a deployed system, an eval report and recovery from a simulated failure",
+            "gate": true
+          }
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "id": "07",
+    "title": "Forward deployed engineering and switch",
+    "when": "Weeks 25–28",
+    "desc": "Turn a technical demo into a measurable enterprise pilot and prepare for interviews.",
+    "branches": [
+      {
+        "title": "Claude FDE delivery and adoption",
+        "links": [
+          {
+            "url": "https://www.aicodex.to/articles/claude-fde-learning-path",
+            "label": "Claude FDE path — partner access / public alternatives"
+          },
+          {
+            "url": "https://anthropic-partners.skilljar.com/path/claude-fde",
+            "label": "Partner FDE training (access may be restricted)"
+          },
+          {
+            "url": "https://academy.claude.com/courses",
+            "label": "Public Claude Academy catalog"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "07-01-01",
+            "text": "Complete public AI fluency, model-selection and adoption training; partner delivery methodology if eligible",
+            "gate": false
+          },
+          {
+            "id": "07-01-02",
+            "text": "Write discovery questions, stakeholder map, baseline, success metrics, scope and acceptance criteria",
+            "gate": false
+          },
+          {
+            "id": "07-01-03",
+            "text": "Create pilot plan, security review, rollout, training, feedback and adoption measurement",
+            "gate": false
+          },
+          {
+            "id": "07-01-04",
+            "text": "Prepare ROI assumptions and limitations; practice explaining trade-offs to a nontechnical stakeholder",
+            "gate": false
+          }
+        ]
+      },
+      {
+        "title": "Portfolio and interview preparation",
+        "links": [
+          {
+            "url": "https://neetcode.io/practice/",
+            "label": "NeetCode practice"
+          },
+          {
+            "url": "https://www.aicodex.to/tools/claude-fde-study-tracker",
+            "label": "Supplemental Claude FDE study tracker"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "07-02-01",
+            "text": "Publish original DocFlow code, architecture, setup instructions, evaluation report and demo video",
+            "gate": false
+          },
+          {
+            "id": "07-02-02",
+            "text": "Build a second small MCP integration or enterprise workflow; show permissions and testing",
+            "gate": false
+          },
+          {
+            "id": "07-02-03",
+            "text": "Practice Python, debugging, SQL, API design, architecture, AI trade-offs and stakeholder scenarios",
+            "gate": false
+          },
+          {
+            "id": "07-02-04",
+            "text": "Do two coding mocks, two system/AI design mocks and one customer discovery role-play",
+            "gate": false
+          },
+          {
+            "id": "07-02-05",
+            "text": "Update résumé with verifiable outcomes; ask contacts about interviews and request relevant referrals",
+            "gate": false
+          },
+          {
+            "id": "07-02-06",
+            "text": "Apply to FDE, Applied AI and AI-native Software Engineer roles; retain backend/platform fallback",
+            "gate": false
+          },
+          {
+            "id": "07-02-07",
+            "text": "GATE: independently build a small feature, diagnose an incident, explain evals and deliver a five-minute customer demo",
+            "gate": true
+          }
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "id": "C",
+    "title": "Claude professional certifications — conditional track",
+    "when": "Eligibility now · exams after skills",
+    "desc": "Separate from core progress: partner-restricted credentials must not block your engineering plan or job search. Fees, blueprints, access and renewal rules can change. Verify with the official programme before booking.",
+    "branches": [
+      {
+        "title": "Check access now — UBS and partner eligibility",
+        "links": [
+          {
+            "label": "Partner Academy",
+            "url": "https://anthropic-partners.skilljar.com/"
+          },
+          {
+            "label": "Partner directory",
+            "url": "https://partnerhub.claude.com/directory"
+          },
+          {
+            "label": "Pearson VUE — Anthropic exams",
+            "url": "https://www.pearsonvue.com/us/en/anthropic.html"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "C-01-01",
+            "text": "Ask UBS learning/AI enablement or vendor team whether employees are eligible and whether sponsorship exists",
+            "gate": false
+          },
+          {
+            "id": "C-01-02",
+            "text": "Confirm Partner Academy registration eligibility through an approved work email; do not assume Copilot access qualifies",
+            "gate": false
+          },
+          {
+            "id": "C-01-03",
+            "text": "If ineligible, use public Academy courses and continue job search; revisit exams after joining an eligible employer",
+            "gate": false
+          }
+        ]
+      },
+      {
+        "title": "Partner FDE path and Claude Code Partner Badge — if eligible",
+        "links": [
+          {
+            "label": "Claude FDE partner path",
+            "url": "https://anthropic-partners.skilljar.com/path/claude-fde"
+          },
+          {
+            "label": "Public alternatives and reported syllabus",
+            "url": "https://www.aicodex.to/articles/claude-fde-learning-path"
+          },
+          {
+            "label": "Partner Academy",
+            "url": "https://anthropic-partners.skilljar.com/"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "C-02-01",
+            "text": "Complete partner-specific platform/model foundations and model selection training",
+            "gate": false
+          },
+          {
+            "id": "C-02-02",
+            "text": "Complete partner Delivery Methodology and Driving enterprise adoption courses",
+            "gate": false
+          },
+          {
+            "id": "C-02-03",
+            "text": "Complete remaining assigned FDE path modules (public equivalents where permitted)",
+            "gate": false
+          },
+          {
+            "id": "C-02-04",
+            "text": "Claude Partner Badge — Claude Code: complete required courses, capstone and scenario assessment; verify current rules",
+            "gate": false
+          }
+        ]
+      },
+      {
+        "title": "CCDV-F · Developer Foundations — first exam, target May–June 2027",
+        "links": [
+          {
+            "label": "Official registration and current exam guides",
+            "url": "https://www.pearsonvue.com/us/en/anthropic.html"
+          },
+          {
+            "label": "Partner Academy",
+            "url": "https://anthropic-partners.skilljar.com/"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "C-03-01",
+            "text": "Confirm eligibility, current fee (previously $125), exam blueprint and renewal policy",
+            "gate": false
+          },
+          {
+            "id": "C-03-02",
+            "text": "Study applications/integration, agent workflows, context/prompt engineering, model selection and optimization",
+            "gate": false
+          },
+          {
+            "id": "C-03-03",
+            "text": "Study tools/MCP, evaluation and debugging, Claude Code, security and safety",
+            "gate": false
+          },
+          {
+            "id": "C-03-04",
+            "text": "Implement a tested tool-using Claude app independently; document failure modes and trade-offs",
+            "gate": false
+          },
+          {
+            "id": "C-03-05",
+            "text": "Complete timed scenario practice using the current official guide; review weak domains",
+            "gate": false
+          },
+          {
+            "id": "C-03-06",
+            "text": "Book only when ready and eligible; pass CCDV-F; save verifiable credential and expiry date",
+            "gate": false
+          }
+        ]
+      },
+      {
+        "title": "CCAR-F · Architect Foundations — second exam, target June–July 2027",
+        "links": [
+          {
+            "label": "Official registration and current exam guides",
+            "url": "https://www.pearsonvue.com/us/en/anthropic.html"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "C-04-01",
+            "text": "Confirm current blueprint and fee (previously $125)",
+            "gate": false
+          },
+          {
+            "id": "C-04-02",
+            "text": "Study agentic architecture, orchestration and Claude Code configuration/workflows",
+            "gate": false
+          },
+          {
+            "id": "C-04-03",
+            "text": "Study prompt engineering, structured output, tool/MCP design, context management and reliability",
+            "gate": false
+          },
+          {
+            "id": "C-04-04",
+            "text": "Write architecture decision records for DocFlow; explain single vs multi-agent designs, failure recovery and security",
+            "gate": false
+          },
+          {
+            "id": "C-04-05",
+            "text": "Complete current scenario practice and assess readiness independently",
+            "gate": false
+          },
+          {
+            "id": "C-04-06",
+            "text": "Book when ready and eligible; pass CCAR-F; save verifiable credential and expiry date",
+            "gate": false
+          }
+        ]
+      },
+      {
+        "title": "Market-ready evidence and renewals",
+        "links": [
+          {
+            "label": "Claude Academy",
+            "url": "https://academy.claude.com/courses"
+          },
+          {
+            "label": "Pearson VUE — current programme policies",
+            "url": "https://www.pearsonvue.com/us/en/anthropic.html"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "C-05-01",
+            "text": "Add earned professional certifications and relevant public badges to LinkedIn with correct credential type",
+            "gate": false
+          },
+          {
+            "id": "C-05-02",
+            "text": "Pair credentials with public DocFlow demo, evaluation report and original source; never claim unearned badges",
+            "gate": false
+          },
+          {
+            "id": "C-05-03",
+            "text": "Check credential validity and renewal window; plan employer-supported renewals if available",
+            "gate": false
+          }
+        ]
+      },
+      {
+        "title": "Later — professional exams and Frontier Academy",
+        "links": [
+          {
+            "label": "Pearson VUE",
+            "url": "https://www.pearsonvue.com/us/en/anthropic.html"
+          },
+          {
+            "label": "Partner Academy",
+            "url": "https://anthropic-partners.skilljar.com/"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "C-06-01",
+            "text": "CCDV-P Developer Professional: revisit after operating a real production Claude application; target late 2027/2028",
+            "gate": false
+          },
+          {
+            "id": "C-06-02",
+            "text": "CCAR-P Architect Professional: revisit after substantial architecture and production ownership",
+            "gate": false
+          },
+          {
+            "id": "C-06-03",
+            "text": "Associate Foundations: low priority for your technical FDE target; pursue only if employer requests",
+            "gate": false
+          },
+          {
+            "id": "C-06-04",
+            "text": "Ask about Frontier Academy nomination through an eligible enterprise or partner after demonstrating real deployments; not an open exam",
+            "gate": false
+          }
+        ]
+      }
+    ],
+    "optional": true,
+    "conditional": true
+  },
+  {
+    "id": "P",
+    "title": "Parallel DSA & review",
+    "when": "Weeks 4–28",
+    "desc": "Keep practicing while learning; aim for 80–100 genuinely understood problems.",
+    "branches": [
+      {
+        "title": "Coding interview practice",
+        "links": [
+          {
+            "url": "https://neetcode.io/practice/",
+            "label": "NeetCode practice and explanations"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "P-01-01",
+            "text": "Arrays, strings and hash maps — 20 problems",
+            "gate": false
+          },
+          {
+            "id": "P-01-02",
+            "text": "Two pointers, sliding window and binary search — 20 problems",
+            "gate": false
+          },
+          {
+            "id": "P-01-03",
+            "text": "Stacks, queues, linked lists and recursion — 15 problems",
+            "gate": false
+          },
+          {
+            "id": "P-01-04",
+            "text": "Trees, heaps and graph basics — 15 problems",
+            "gate": false
+          },
+          {
+            "id": "P-01-05",
+            "text": "Mixed timed problems and weak-topic review — 10–30 problems",
+            "gate": false
+          },
+          {
+            "id": "P-01-06",
+            "text": "Repeat difficult problems without hints; explain time and space complexity",
+            "gate": false
+          }
+        ]
+      },
+      {
+        "title": "Weekly competency review",
+        "links": [],
+        "tasks": [
+          {
+            "id": "P-02-01",
+            "text": "Use a 70% practice / 30% instruction ratio; attempt tasks 25–40 minutes before hints",
+            "gate": false
+          },
+          {
+            "id": "P-02-02",
+            "text": "Keep a learning log: what can I build, debug and explain without AI?",
+            "gate": false
+          },
+          {
+            "id": "P-02-03",
+            "text": "Reassess schedule after the first five weeks; repeat failed gates before advancing",
+            "gate": false
+          }
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "id": "X",
+    "title": "Optional depth — after core gates",
+    "when": "As needed",
+    "desc": "Only if a target role requires these. Not part of the core completion score.",
+    "branches": [
+      {
+        "title": "Infrastructure and role-specific depth",
+        "links": [
+          {
+            "url": "https://developer.hashicorp.com/terraform/tutorials",
+            "label": "Terraform tutorials"
+          },
+          {
+            "url": "https://kubernetes.io/docs/tutorials/kubernetes-basics/",
+            "label": "Kubernetes Basics"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "X-01-01",
+            "text": "Learn Terraform state, plans and a small Azure module",
+            "gate": false
+          },
+          {
+            "id": "X-01-02",
+            "text": "Learn Kubernetes pods, services, deployments, logs and probes; troubleshoot a broken pod",
+            "gate": false
+          },
+          {
+            "id": "X-01-03",
+            "text": "Study distributed systems, queues, consistency, scaling and concurrency more deeply if targeting Nutanix",
+            "gate": false
+          },
+          {
+            "id": "X-01-04",
+            "text": "Add React/TypeScript or cloud-specific skills only for roles that require them",
+            "gate": false
+          }
+        ]
+      }
+    ],
+    "optional": true
+  }
+]
